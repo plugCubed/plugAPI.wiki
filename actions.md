@@ -1,11 +1,10 @@
-## These will be moved to seperate sites (hopefully) soon.
-
 * [connect](actions\\connect)
 * [joinRoom](actions\\joinRoom)
 * [chat](actions\\chat)
 * [woot](actions\\woot)
 * [meh](actions\\meh)
 
+## These will be moved to seperate sites (hopefully) soon.
 #### vote: (updown, [, callback:fn ])
 
 Vote on the actual song with a string.
