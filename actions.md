@@ -1,62 +1,11 @@
 ## These will be moved to seperate sites (hopefully) soon.
 
 * [connect](actions\\connect)
+* [joinRoom](actions\\joinRoom)
+* [chat](actions\\chat)
+* [woot](actions\\woot)
+* [meh](actions\\meh)
 
-#### joinRoom: (name, [, callback:fn ])
-
-Join a room on plug.dj
-
-##### name
-*<small>string (required)</small>*
-
-The name of the room to join.
-
-##### callback
-*<small>callback (optional)</small>*
-
-##### Example
-*<small>This is not a parameter!</small>*
-```
-bot.joinRoom('coding-soundtrack');
-```
-#### chat: (msg)
-
-Sends a Message in the Chat.
-
-##### msg
-*<small>string</small>*
-
-The Message to send.
-
-##### Example
-*<small>This is not a parameter!</small>*
-```
-bot.chat('Hello World!');
-```
-#### woot: ([ callback:fn ])
-
-Woots the actual song.
-
-##### callback
-*<small>callback (optional)</small>*
-
-##### Example
-*<small>This is not a parameter!</small>*
-```
-bot.woot();
-```
-#### meh: ([ callback:fn ])
-
-Mehs the actual song.
-
-##### callback
-*<small>callback (optional)</small>*
-
-##### Example
-*<small>This is not a parameter!</small>*
-```
-bot.meh();
-```
 #### vote: (updown, [, callback:fn ])
 
 Vote on the actual song with a string.
