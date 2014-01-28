@@ -211,6 +211,7 @@ Returns array containing ambassadors currently in the room
 
 #### moderateKickUser: (id, reason)
 
+#### moderateDeleteChat: (chatID)
 
 #### createPlaylist: (name, callback)
 
