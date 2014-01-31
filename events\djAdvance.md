@@ -1,20 +1,13 @@
-```
-data:
-    currentDJ: 'user id'
-    djs: [ [Object], [Object], [Object], [Object], [Object] ]
-    mediaStartTime: 'start time'
-    media: 
-        title: 'song title'
-        format: 'x'
-        author: 'song author'
-        cid: 'xxxxxxxx'
-        duration: duration in seconds
-        id: 'format:cid'
-    playlistID: 'playlist id'
-    earn: true/false
-    historyID: 'id for song history'
-type: 'djAdvance'
-```
+| Key            | Type             | Description                                         |
+| -------------- | ---------------- | --------------------------------------------------- |
+| currentDJ      | string           | UserID of current DJ                                |
+| djs            | array of objects | List of DJs (including current DJ)                  |
+| mediaStartTime | string           | Server timestamp for when the media started playing |
+| media          | object           | Media informations                                  |
+| playlistID     | string           | ID of playlist that is playing                      |
+| earn           | boolean          | If the previus DJ earned points from his play       |
+| historyID      | string           | ID of the play in history                           |
+
 Example:
 ```
 { data: 
