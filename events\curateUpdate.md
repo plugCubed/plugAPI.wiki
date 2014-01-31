@@ -1,8 +1,6 @@
-```
-data:
-    id: 'user id' 
-    type: 'curateUpdate'
-```
+| Key |  Type  | Description        | 
+| --- | ------ | -------------------|
+| ID  | String | UserID Of Curator  |
 Example:
 ```
 { data: { id: 'xxxxxxxxxxxxxxxxxxxxxxxx' },
