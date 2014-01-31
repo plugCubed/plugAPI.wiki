@@ -12,3 +12,4 @@ Read about some of the different events here.
 * [djAdvance](events\\djAdvance)
 * [djUpdate](events\\djUpdate)
 * [modSkip] (events\\modSkip)
+* [modMoveDJ] (events\\modMoveDJ)
