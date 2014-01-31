@@ -1,11 +1,10 @@
-```
-data:
-    fromID: 'user id'
-    message: 'message text'
-    from: 'username'
-    type: 'emote'
-    chatID: 'chat id'
-```
+| Key     | Type | Description      |
+| ------- | ---- | -----------------|
+| fromID  |String| userID of user   |
+| message |String| Chat message     |
+| from    |String| Username of user |
+| type    |String| Data type of msg |
+| chatID  |String| Unique ID of msg |
 Example:
 ```
 {   fromID: 'xxxxxxxxxxxxxxxxxxxxxxxx',
