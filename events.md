@@ -11,3 +11,4 @@ Read about some of the different events here.
 * [curateUpdate](events\\curateUpdate)
 * [djAdvance](events\\djAdvance)
 * [djUpdate](events\\djUpdate)
+* [modSkip] (events\\modSkip)
