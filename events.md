@@ -1,6 +1,7 @@
 Read about some of the different events here.
 
 **Note:** Not all of these are up-to-date.
+* [boothCycle]  (events\\boothCycle)
 * [boothLocked] (events\\boothLocked)
 * [chat](events\\chat)
 * [chatDelete] (events\\chatDelete)
