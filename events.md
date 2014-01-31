@@ -1,15 +1,17 @@
 Read about some of the different events here.
 
 **Note:** Not all of these are up-to-date.
-* [roomJoin](events\\roomJoin)
 * [chat](events\\chat)
-* [emote](events\\emote)
-* [userLeave](events\\userLeave)
-* [userJoin](events\\userJoin)
-* [userUpdate](events\\userUpdate)
-* [voteUpdate](events\\voteUpdate)
+* [chatDelete] (events\\chatDelete)
 * [curateUpdate](events\\curateUpdate)
 * [djAdvance](events\\djAdvance)
 * [djUpdate](events\\djUpdate)
+* [emote](events\\emote)
 * [modSkip] (events\\modSkip)
 * [modMoveDJ] (events\\modMoveDJ)
+* [roomJoin](events\\roomJoin)
+* [userJoin](events\\userJoin)
+* [userLeave](events\\userLeave)
+* [userUpdate](events\\userUpdate)
+* [voteUpdate](events\\voteUpdate)
+
