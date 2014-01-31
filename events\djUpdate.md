@@ -1,19 +1,13 @@
 ```
 data: 
-    plays: times the dj played a song, id: 'user id'
-    plays: times the dj played a song, id: 'user id'
-    plays: times the dj played a song, id: 'user id'
-    plays: times the dj played a song, id: 'user id'
-    plays: times the dj played a song, id: 'user id'
+    djs: [ [Object], [Object], [Object], [Object], [Object], [Object] ]
+    remove: null
 type: 'djUpdate'
 ```
 Example:
 ```
-{ data: 
-   [ { plays: 2, id: 'xxxxxxxxxxxxxxxxxxxxxxxx' },
-     { plays: 13, id: 'xxxxxxxxxxxxxxxxxxxxxxxx' },
-     { plays: 7, id: 'xxxxxxxxxxxxxxxxxxxxxxxx' },
-     { plays: 10, id: 'xxxxxxxxxxxxxxxxxxxxxxxx' },
-     { plays: 0, id: 'xxxxxxxxxxxxxxxxxxxxxxxx' } ],
+{ data:
+   { djs: [ [Object], [Object], [Object], [Object], [Object], [Object] ],
+     remove: null },
   type: 'djUpdate' }
 ```
