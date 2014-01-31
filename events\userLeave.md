@@ -1,7 +1,7 @@
-```
-data:
-    id: 'user id'
-type: 'userLeave'
+| Key     | Type | Description      |
+| ------- | ---- | -----------------|
+| id      |String| userID of user   |
+
 ```
 Example:
 ```
