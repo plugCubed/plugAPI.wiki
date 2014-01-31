@@ -1,16 +1,14 @@
-```
-data:
-    username: 'username'
-    status: 0/1/2/3/4/5
-    fans: fans
-    listenerPoints: points from listeners
-    language: 'language'
-    avatarID: 'bud03'
-    id: 'xxxxxxxxxxxxxxxxxxxxxxxx'
-    curatorPoints: points from curators
-    djPoints: points from DJing
-type: 'userJoin'
-```
+| Key               | Type | Description       |
+| -------           | ---- | ----------------- |
+| username          |String| Username of user  |
+| status            |Int   | User status (0 - Available , 1- AFK , 2-3 Gaming, 4 Idle) |
+| fans              |Int   | Number of fans    |
+| listenerPoints    |Int   | Number of points earned by wooting |
+| language          |String| language of user |
+| avatarID          |String| Avatar of user   |
+| id                |String| User ID of user  |
+| curatorPoints     |Int   | Number of points earned by grabbing |
+| djPoints          |Int   | number of points earned by djing    |
 Example:
 ```
 { data: 
