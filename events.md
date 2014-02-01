@@ -11,6 +11,7 @@ Read about some of the different events here.
 * [emote](events\\emote)
 * [modAddDj] (events\\modAddDJ)
 * [modMoveDJ] (events\\modMoveDJ)
+* [ModRemoveDJ] (events\\modRemoveDJ)
 * [modSkip] (events\\modSkip)
 * [roomJoin](events\\roomJoin)
 * [userJoin](events\\userJoin)
