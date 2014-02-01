@@ -9,6 +9,7 @@ Read about some of the different events here.
 * [djAdvance](events\\djAdvance)
 * [djUpdate](events\\djUpdate)
 * [emote](events\\emote)
+* [followJoin] (events\\followJoin)
 * [modAddDj] (events\\modAddDJ)
 * [modMoveDJ] (events\\modMoveDJ)
 * [ModRemoveDJ] (events\\modRemoveDJ)
