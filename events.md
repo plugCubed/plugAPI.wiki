@@ -13,7 +13,7 @@ Read about some of the different events here.
 * [modAddDj] (events\\modAddDJ)
 * [modBan] (events\\modBan)
 * [modMoveDJ] (events\\modMoveDJ)
-* [ModRemoveDJ] (events\\modRemoveDJ)
+* [modRemoveDJ] (events\\modRemoveDJ)
 * [modSkip] (events\\modSkip)
 * [roomJoin](events\\roomJoin)
 * [userJoin](events\\userJoin)
