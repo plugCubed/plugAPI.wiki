@@ -1,4 +1,4 @@
-### sendChat: (msg[, timeout])
+### sendChat(msg[, timeout])
 
 Sends a message in the chat.
 
