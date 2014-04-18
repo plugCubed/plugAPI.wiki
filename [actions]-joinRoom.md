@@ -1,4 +1,4 @@
-#### joinRoom: (name, [, callback:fn ])
+#### joinRoom(name, [, callback:fn ])
 
 Join a room on plug.dj
 
