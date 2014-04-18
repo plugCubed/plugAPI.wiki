@@ -1,6 +1,6 @@
 * [connect](actions\\connect)
 * [joinRoom](actions\\joinRoom)
-* [chat](actions\\chat)
+* [sendChat](actions\\sendChat)
 * [woot](actions\\woot)
 * [meh](actions\\meh)
 
