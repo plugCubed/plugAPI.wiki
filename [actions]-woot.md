@@ -1,4 +1,4 @@
-#### woot: ([ callback:fn ])
+#### woot([ callback:fn ])
 
 Woots the actual song.
 
