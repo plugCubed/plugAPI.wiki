@@ -1,4 +1,4 @@
-#### meh: ([ callback:fn ])
+#### meh([ callback:fn ])
 
 Mehs the actual song.
 
