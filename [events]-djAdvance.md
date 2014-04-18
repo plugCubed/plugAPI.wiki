@@ -8,21 +8,28 @@
 | earn           | boolean          | If the previus DJ earned points from his play       |
 | historyID      | string           | ID of the play in history                           |
 
-Example:
-```
-{ data: 
-   { currentDJ: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-     djs: [ [Object], [Object], [Object], [Object], [Object] ],
-     mediaStartTime: '2012-11-28 21:12:28.674382',
-     media: 
-      { title: 'Freefire - Dataloss (Darth & Vader Remix)',
+### Example
+```javascript
+{
+    currentDJ: 'xxxxxxxxxxxxxxxxxxxxxxxx',
+    djs: [
+        [Object],
+        [Object],
+        [Object],
+        [Object],
+        [Object]
+    ],
+    mediaStartTime: '2012-11-28 21:12:28.674382',
+    media: {
+        title: 'Freefire - Dataloss (Darth & Vader Remix)',
         format: 'x',
         author: 'Mateus Rossetto',
         cid: 'xxxxxxxx',
         duration: 332.935,
-        id: 'x:xxxxxxxx' },
-     playlistID: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-     earn: true,
-     historyID: 'xxxxxxxxxxxxxxxxxxxxxxxx' },
-  type: 'djAdvance' }
+        id: 'x:xxxxxxxx'
+    },
+    playlistID: 'xxxxxxxxxxxxxxxxxxxxxxxx',
+    earn: true,
+    historyID: 'xxxxxxxxxxxxxxxxxxxxxxxx'
+}
 ```

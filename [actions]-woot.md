@@ -1,12 +1,18 @@
-#### woot([ callback:fn ])
+#### woot([callback])
 
 Woots the actual song.
 
-##### callback
-*<small>callback (optional)</small>*
+***
 
-##### Example
-*<small>This is not a parameter!</small>*
-```
+### Parameters
+
+##### callback *<small>function (optional)</small>*
+
+Callback function to be called with data from server.
+
+***
+
+### Example
+```javascript
 bot.woot();
 ```

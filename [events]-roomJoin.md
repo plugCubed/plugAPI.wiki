@@ -2,9 +2,9 @@
 arguments: [roomname, data]
 ```
 
-Please note: The data object is only for advanced users of the API.
+**Please note:** The `data` object is only for advanced users of the API.
 
-Example:
+### Example
 ```
 ♫ Radiant Music ♫, {dataObject}
 ```

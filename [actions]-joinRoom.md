@@ -1,17 +1,22 @@
-#### joinRoom(name, [, callback:fn ])
+#### joinRoom(name[, callback ])
 
 Join a room on plug.dj
 
-##### name
-*<small>string (required)</small>*
+***
+
+### Parameters
+
+##### name *<small>string</small>*
 
 The name of the room to join.
 
-##### callback
-*<small>callback (optional)</small>*
+##### callback *<small>function (optional)</small>*
 
-##### Example
-*<small>This is not a parameter!</small>*
-```
+Callback function to be called with data from server.
+
+***
+
+### Example
+```javascript
 bot.joinRoom('coding-soundtrack');
 ```

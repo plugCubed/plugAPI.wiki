@@ -2,7 +2,9 @@
 | ------- | ------ | -------------- |
 | id      | String | userID of user |
 
-Example:
-```
-{ data: { id: 'xxxxxxxxxxxxxxxxxxxxxxxx' }, type: 'userLeave' }
+### Example
+```javascript
+{
+    id: 'xxxxxxxxxxxxxxxxxxxxxxxx'
+}
 ```
