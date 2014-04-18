@@ -1,8 +1,8 @@
-* [connect](actions\\connect)
-* [joinRoom](actions\\joinRoom)
-* [sendChat](actions\\sendChat)
-* [woot](actions\\woot)
-* [meh](actions\\meh)
+* [connect]([actions] connect)
+* [joinRoom]([actions] joinRoom)
+* [sendChat]([actions] sendChat)
+* [woot]([actions] woot)
+* [meh]([actions] meh)
 
 ## These will be moved to seperate sites (hopefully) soon.
 #### vote: (updown, [, callback:fn ])
