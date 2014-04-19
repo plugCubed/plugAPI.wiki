@@ -1,6 +1,7 @@
 ### moderateBanUser(userID[, reason[, duration[, callback]]])
 
-Sends a message in the chat.
+Bans an user from the room.
+The bot needs to have bouncer permission or higher.
 
 ***
 
