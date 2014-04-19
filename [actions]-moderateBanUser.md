@@ -6,7 +6,7 @@ Sends a message in the chat.
 
 ### Parameters
 
-##### userOD
+##### userID
 *<small>string</small>*
 
 The user's ID.
