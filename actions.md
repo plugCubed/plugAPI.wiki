@@ -4,6 +4,7 @@
 * [woot]([actions] woot)
 * [meh]([actions] meh)
 * [moderateBanUser]([actions] moderateBanUser)
+* [moderateUnbanUser]([actions] moderateUnbanUser)
 
 ## These will be moved to seperate sites (hopefully) soon.
 #### vote: (updown, [, callback:fn ])
