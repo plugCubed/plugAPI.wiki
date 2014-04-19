@@ -1,5 +1,5 @@
 ### moderateUnBanUser(userID[, callback])
-*(1.0.0 ; deprecated since 2.1.0<)*
+*(1.0.0 ; deprecated since 2.1.0)*
 
 *This function will be removed in a upcoming version.*
 Use [moderateUnbanUser](#moderateunbanuseruserid-callback-1) instead.
@@ -31,6 +31,5 @@ Callback function.
 
 ### Example
 ```javascript
-// Ban user forever for spamming or trolling
 bot.moderateUnbanUser('xxxxxxxxxxxxxxxxxxxxxxxx');
 ```
