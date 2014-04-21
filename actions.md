@@ -1,10 +1,43 @@
+* activatePlaylist
+* addSongToPlaylist
 * [connect]([actions] connect)
-* [joinRoom]([actions] joinRoom)
-* [sendChat]([actions] sendChat)
-* [woot]([actions] woot)
+* createPlaylist
+* getAdmins
+* getAmbassadors
+* getAudience
+* getDJ
+* getDJs
+* getHost
+* getMedia
+* getPlaylists
+* getRoomScore
+* getSelf
+* getStaff
+* getTimeElapsed
+* getTimeRemaining
+* getUser
+* getUsers
+* getWaitList
+* getWaitListPosition
+* [log]([actions] log)
 * [meh]([actions] meh)
+* playlistMoveSong
+* [sendChat]([actions] sendChat)
+* [setLogObject *deprecated*]([actions] setLogger)
+* [setLogger]([actions] setLogger)
+* [woot]([actions] woot)
+
+## Moderation actions
+
+* moderateAddDJ
 * [moderateBanUser]([actions] moderateBanUser)
+* moderateDeleteChat
+* moderateForceSkip
+* moderateLockWaitList
+* moderateRemoveDJ
+* moderateSetRole
 * [moderateUnbanUser]([actions] moderateUnbanUser)
+* [moderateUnBanUser *deprecated*]([actions] moderateUnbanUser)
 
 ## These will be moved to seperate sites (hopefully) soon.
 #### vote: (updown, [, callback:fn ])
@@ -21,10 +54,10 @@ Either 'up' or 'down', calls the appropriate function (woot() or meh()).
 
 ##### Example
 *<small>This is not a parameter!</small>*
-```
+```javascript
 bot.vote('up'); //woot the song
 ```
-```
+```javascript
 bot.vote('down'); //meh the song
 ```
 #### changeRoomInfo: (name, description, [, callback:fn ])
@@ -46,7 +79,7 @@ The rooms description.
 
 ##### Example
 *<small>This is not a parameter!</small>*
-```
+```javascript
 bot.changeRoomInfo('Hello World', 'This is a new description for my room.');
 ```
 #### changeRoomOptions: (boothLocked, waitListEnabled, maxPlays, maxDJs, [, callback:fn ])
@@ -78,7 +111,7 @@ Limit DJs on the booth to this number (usually 5).
 
 ##### Example
 *<small>This is not a parameter!</small>*
-```
+```javascript
 bot.changeRoomOptions(false, false, 1, 5);
 ```
 #### joinBooth: ([ callback:fn ])
@@ -90,7 +123,7 @@ Joins the DJ booth if there is a free place.
 
 ##### Example
 *<small>This is not a parameter!</small>*
-```
+```javascript
 bot.joinBooth();
 ```
 #### leaveBooth: ([ callback:fn ])
@@ -102,7 +135,7 @@ Leave the DJ booth.
 
 ##### Example
 *<small>This is not a parameter!</small>*
-```
+```javascript
 bot.leaveBooth();
 ```
 #### removeDJ: (userid [, callback:fn ])
@@ -114,7 +147,7 @@ Removes a DJ from the DJ booth if possible. The user has to be in the booth and 
 
 ##### Example
 *<small>This is not a parameter!</small>*
-```
+```javascript
 bot.removeDJ('xxxxxxxxxxxxxxxxxxxxxxxx');
 ```
 #### moveDJ: (userid, position [, callback:fn ])
@@ -132,7 +165,7 @@ Moves a DJ to a new position in the waitlist.  Waitlist numbering beings with po
 
 ##### Example
 *<small>This is not a parameter!</small>*
-```
+```javascript
 bot.moveDJ('xxxxxxxxxxxxxxxxxxxxxxxx',4);
 ```
 #### skipSong: ([ callback:fn ])
@@ -145,7 +178,7 @@ Skips the current song. You need to be DJ or have the permission to skip a song.
 ##### Example
 *<small>This is not a parameter!</small>*
 
-```
+```javascript
 bot.skipSong();
 ```
 
