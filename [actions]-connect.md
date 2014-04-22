@@ -16,6 +16,12 @@ http://plug.dj/test/ would have `test` as roomID.
 
 ***
 
+### Returns
+
+`undefined`
+
+***
+
 ### Example
 ```javascript
 bot.connect('coding-soundtrack');

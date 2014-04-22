@@ -18,7 +18,13 @@ Amount of seconds before the bot deletes the message.
 
 ***
 
+### Returns
+
+`undefined`
+
+***
+
 ### Example
-```
+```javascript
 bot.sendChat('Hello World!');
 ```

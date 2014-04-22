@@ -17,15 +17,19 @@ The bot needs to have manager permission or higher.
 
 ### Parameters
 
-##### userID
-*<small>string</small>*
+##### userID *<small>string</small>*
 
 The user's ID.
 
-##### callback (optional)
-*<small>function</small>*
+##### callback *<small>function (optional)</small>*
 
 Callback function.
+
+***
+
+### Returns
+
+`true` if request queued; otherwise `false`
 
 ***
 

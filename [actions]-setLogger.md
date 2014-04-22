@@ -23,6 +23,12 @@ Logger object
 
 ***
 
+### Returns
+
+`true` if logger set; otherwise `false`
+
+***
+
 ### Example
 ```javascript
 // Change the logger to only write messages to console and not include the timestamp.

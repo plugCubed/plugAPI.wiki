@@ -1,4 +1,4 @@
-* activatePlaylist
+* [activatePlaylist]([actions] activatePlaylist)
 * addSongToPlaylist
 * [connect]([actions] connect)
 * createPlaylist
@@ -15,6 +15,7 @@
 * getStaff
 * getTimeElapsed
 * getTimeRemaining
+* [getTwitterAuth]([actions] getTwitterAuth)
 * getUser
 * getUsers
 * getWaitList

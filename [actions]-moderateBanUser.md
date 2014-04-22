@@ -12,8 +12,7 @@ The bot needs to have bouncer permission or higher.
 
 The user's ID.
 
-##### reason (optional)
-*<small>int</small>*
+##### reason *<small>int (optional)</small>*
 
 Reason for ban.
 * 0: Spamming or trolling **(default)**
@@ -22,18 +21,22 @@ Reason for ban.
 * 3: Repeatedly playing inappropriate genre(s)
 * 4: Negative attitude
 
-##### duration (optional)
-*<small>int</small>*
+##### duration *<small>int (optional)</small>*
 
 Duration of ban.
 * 60: Hour
 * 1440: Day
 * -1: Forever **(default)**
 
-##### callback (optional)
-*<small>function</small>*
+##### callback *<small>function (optional)</small>*
 
 Callback function.
+
+***
+
+### Returns
+
+`true` if request queued; otherwise `false`
 
 ***
 

@@ -19,9 +19,7 @@ Additional message parts to be logged.
 
 ### Returns
 
-```javascript
-undefined
-```
+`undefined`
 
 ***
 
