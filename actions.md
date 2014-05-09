@@ -19,7 +19,7 @@
 * [log]([actions] log)
 * [sendChat]([actions] sendChat)
 * [setLogObject]([actions] setLogger) *deprecated*
-* [setLogger]([actions] setLogger)
+* [setLogger]([actions] setLogger#setloggerlogobject)
 
 ## Vote
 
@@ -42,5 +42,5 @@
 * moderateLockWaitList
 * moderateRemoveDJ
 * moderateSetRole
-* [moderateUnbanUser]([actions] moderateUnbanUser)
 * [moderateUnBanUser]([actions] moderateUnbanUser) *deprecated*
+* [moderateUnbanUser]([actions] moderateUnbanUser#moderateunbanuseruserid-callback-1)
