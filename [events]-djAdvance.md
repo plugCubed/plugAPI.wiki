@@ -1,25 +1,45 @@
 | Key            | Type             | Description                                         |
 | -------------- | ---------------- | --------------------------------------------------- |
-| currentDJ      | string           | UserID of current DJ                                |
-| djs            | array of objects | List of DJs (including current DJ)                  |
-| mediaStartTime | string           | Server timestamp for when the media started playing |
+| dj             | user object      | Current DJ                                          |
+| lasyPlay       | object           | Informations about last play                        |
 | media          | object           | Media informations                                  |
-| playlistID     | string           | ID of playlist that is playing                      |
+| mediaStartTime | string           | Server timestamp for when the media started playing |
 | earn           | boolean          | If the previus DJ earned points from his play       |
-| historyID      | string           | ID of the play in history                           |
 
 ### Example
 ```javascript
 {
     currentDJ: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-    djs: [
-        [Object],
-        [Object],
-        [Object],
-        [Object],
-        [Object]
-    ],
-    mediaStartTime: '2012-11-28 21:12:28.674382',
+    dj: {
+        user: {
+            id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
+            username: 'plug.dj',
+            ...
+        }
+    },
+    lastPlay: {
+        dj: {
+            user: {
+                id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
+                username: 'plug.dj',
+                ...
+            }
+        },
+        media: {
+            title: 'Freefire - Dataloss (Darth & Vader Remix)',
+            format: 'x',
+            author: 'Mateus Rossetto',
+            cid: 'xxxxxxxx',
+            duration: 332.935,
+            id: 'x:xxxxxxxx'
+        },
+        score: {
+            positive: 5,
+            listeners: 9,
+            curates: 1,
+            negative: 0
+        }
+    },
     media: {
         title: 'Freefire - Dataloss (Darth & Vader Remix)',
         format: 'x',
@@ -28,8 +48,7 @@
         duration: 332.935,
         id: 'x:xxxxxxxx'
     },
-    playlistID: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-    earn: true,
-    historyID: 'xxxxxxxxxxxxxxxxxxxxxxxx'
+    mediaStartTime: '2012-11-28 21:12:28.674382',
+    earn: true
 }
 ```
