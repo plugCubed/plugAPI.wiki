@@ -15,11 +15,11 @@ The user's ID.
 ##### reason *<small>int (optional)</small>*
 
 Reason for ban.
-* 0: Spamming or trolling **(default)**
-* 1: Verbal abuse or offensive language
-* 2: Playing offensive videos/songs
-* 3: Repeatedly playing inappropriate genre(s)
-* 4: Negative attitude
+* 1: Spamming or trolling **(default)**
+* 2: Verbal abuse or offensive language
+* 3: Playing offensive videos/songs
+* 4: Repeatedly playing inappropriate genre(s)
+* 5: Negative attitude
 
 ##### duration *<small>int (optional)</small>*
 
