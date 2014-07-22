@@ -6,7 +6,7 @@ Get the current song.
 
 ### Returns
 
-Media object of the current song or `null` if now media is playing.
+Media object of the current song or `null` if no media is playing.
 
 ***
 
