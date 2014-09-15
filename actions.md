@@ -18,8 +18,7 @@
 * [getWaitListPosition]([actions] getWaitListPosition)
 * [log]([actions] log)
 * [sendChat]([actions] sendChat)
-* [setLogObject]([actions] setLogger) *deprecated*
-* [setLogger]([actions] setLogger#setloggerlogobject)
+* [setLogger]([actions] setLogger)
 
 ## Vote
 
@@ -42,5 +41,4 @@
 * moderateLockWaitList
 * moderateRemoveDJ
 * moderateSetRole
-* [moderateUnBanUser]([actions] moderateUnbanUser) *deprecated*
-* [moderateUnbanUser]([actions] moderateUnbanUser#moderateunbanuseruserid-callback-1)
+* [moderateUnbanUser]([actions] moderateUnbanUser)
