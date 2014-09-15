@@ -1,12 +1,3 @@
-### moderateUnBanUser(userID[, callback])
-*(1.0.0 ; deprecated since 2.1.0)*
-
-*This function will be removed in a upcoming version.*
-Use [moderateUnbanUser](#moderateunbanuseruserid-callback-1) instead.
-
-***
-***
-
 ### moderateUnbanUser(userID[, callback])
 *(2.1.0)*
 
