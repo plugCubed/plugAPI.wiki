@@ -1,12 +1,3 @@
-### setLogObject(logObject)
-*(1.0.0 ; deprecated since 2.1.0)*
-
-*This function will be removed in a upcoming version.*
-Use [setLogger](#setloggerlogobject) instead.
-
-***
-***
-
 ### setLogger(logObject)
 *(2.1.0)*
 
