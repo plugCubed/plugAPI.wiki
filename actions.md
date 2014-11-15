@@ -11,7 +11,6 @@
 * [getStaff]([actions] getStaff)
 * [getTimeElapsed]([actions] getTimeElapsed)
 * [getTimeRemaining]([actions] getTimeRemaining)
-* [getTwitterAuth]([actions] getTwitterAuth)
 * [getUser]([actions] getUser)
 * [getUsers]([actions] getUsers)
 * [getWaitList]([actions] getWaitList)
