@@ -1,4 +1,4 @@
-Welcome to the plugapi wiki!
+Welcome to the plugAPI wiki!
 
 [Events](https://github.com/TATDK/plugapi/wiki/events) - Read about some of the events.
 
