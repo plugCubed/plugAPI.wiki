@@ -6,7 +6,7 @@ Read about some of the different events here.
 * [chat]([events] chat)
 * [chatDelete] ([events] chatDelete)
 * [curateUpdate]([events] curateUpdate)
-* [djAdvance]([events] djAdvance)
+* [advance]([events] advance)
 * [djUpdate]([events] djUpdate)
 * [emote]([events] emote)
 * [followJoin] ([events] followJoin)
