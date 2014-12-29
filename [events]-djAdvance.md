@@ -1,7 +1,7 @@
 | Key            | Type             | Description                                         |
 | -------------- | ---------------- | --------------------------------------------------- |
 | dj             | user object      | Current DJ                                          |
-| lasyPlay       | object           | Informations about last play                        |
+| lastPlay       | object           | Informations about last play                        |
 | media          | object           | Media informations                                  |
 | mediaStartTime | string           | Server timestamp for when the media started playing |
 | earn           | boolean          | If the previus DJ earned points from his play       |
