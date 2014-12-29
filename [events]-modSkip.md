@@ -1,12 +1,12 @@
-| Key       | Type   | Description       |
-| --------- | ------ | ----------------- |
-| moderator | String | Username of mod   |
-| id        | String | id of mod         |
+| Key       | Type    | Description       |
+| --------- | ------- | ----------------- |
+| mi        | Integer | Id of mod         |
+| m         | String  | Name of mod       |
 
 ### Example
 ```javascript
 {
-    moderator: 'xxxxxxxxxxx',
-    id: 'xxxxxxxxxxxxxxxxxxxxxxxx'
+    mi: xxxxxxx,
+    m: 'xxxxxxxxxxxxxxxxxxxxxxxx'
 }
 ```
