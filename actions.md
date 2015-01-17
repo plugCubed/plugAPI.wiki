@@ -36,7 +36,7 @@
 * moderateAddDJ
 * [moderateBanUser]([actions] moderateBanUser)
 * moderateDeleteChat
-* moderateForceSkip
+* [moderateForceSkip]([actions] moderateForceSkip)
 * moderateLockWaitList
 * moderateRemoveDJ
 * moderateSetRole
