@@ -1,4 +1,4 @@
-### moderateForceSkip([, callback]])
+### moderateForceSkip([, callback])
 
 Skips the song.
 The bot needs to have bouncer permission or higher.
