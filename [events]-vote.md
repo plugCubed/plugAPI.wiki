@@ -6,7 +6,7 @@
 ### Example
 ```javascript
 {
-    vote: 1,
-    id: 'xxxxxxxxxxxxxxxxxxxxxxxx'
+    id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
+    vote: 1
 }
 ```
