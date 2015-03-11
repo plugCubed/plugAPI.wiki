@@ -19,5 +19,5 @@ Read about some of the different events here.
 * [userJoin]([events] userJoin)
 * [userLeave]([events] userLeave)
 * [userUpdate]([events] userUpdate)
-* [voteUpdate]([events] voteUpdate)
+* [vote]([events] vote)
 
