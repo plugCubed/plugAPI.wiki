@@ -1,10 +1,10 @@
 ```
-arguments: [roomname, data]
+arguments: [roomname]
 ```
-
-**Please note:** The `data` object is only for advanced users of the API.
 
 ### Example
 ```
-♫ Radiant Music ♫, {dataObject}
+bot.on("roomJoin", function(roomname) {
+    console.log("Joined: " + roomname); // Outputs: "Joined: ♫ Radiant Music ♫"
+});
 ```
