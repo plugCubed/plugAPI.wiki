@@ -15,15 +15,25 @@ User object of yourself.
 bot.getSelf();
 /*
 {
-    username: 'username',
+    avatarID: "rave08",
+    badge: "music-s04",
+    blurb: "plugAPI",
+    ep: undefined,
+    gRole: 0,
+    id: XXXXXXXX,
+    ignores: Array[0],
+    joined: 2014-12-16 12:13:14.982713,
+    language: "en",
+    level: 4
+    notifications: Array[0],
+    pVibes: undefined,
+    pw: true,
+    role: 0,
+    slug: "plug-api",
     status: 0,
-    fans: 3,
-    listenerPoints: 164,
-    language: 'en',
-    avatarID: 'bud03',
-    id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-    curatorPoints: 0,
-    djPoints: 76
+    username: "Plug API",
+    vote: 0,
+    xp: 623
 }
 */
 ```
