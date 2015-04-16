@@ -21,7 +21,7 @@ Reason for ban.
 * 4: Repeatedly playing inappropriate genre(s)
 * 5: Negative attitude
 
-##### duration *<small>int (optional)</small>*
+##### duration *<small>string (optional)</small>*
 
 Duration of ban.
 * `h` *or* `PlugAPI.BAN.HOUR`: Hour 
