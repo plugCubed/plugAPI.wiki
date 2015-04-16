@@ -24,9 +24,9 @@ Reason for ban.
 ##### duration *<small>int (optional)</small>*
 
 Duration of ban.
-* 60: Hour `PlugAPI.BAN.HOUR`
-* 1440: Day `PlugAPI.BAN.DAY`
-* -1: Forever **(default)** `PlugAPI.BAN.PERMA`
+* `h` *or* `PlugAPI.BAN.HOUR`: Hour 
+* `d` *or* `PlugAPI.BAN.DAY` : Day 
+* `f` *or* `PlugAPI.BAN.PERMA` : Forever **(default)** 
 
 ##### callback *<small>function (optional)</small>*
 
