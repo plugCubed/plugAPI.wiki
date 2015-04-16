@@ -24,9 +24,9 @@ Reason for ban.
 ##### duration *<small>int (optional)</small>*
 
 Duration of ban.
-* 60: Hour
-* 1440: Day
-* -1: Forever **(default)**
+* 60: Hour `PlugAPI.BAN.HOUR`
+* 1440: Day `PlugAPI.BAN.DAY`
+* -1: Forever **(default)** `PlugAPI.BAN.PERMA`
 
 ##### callback *<small>function (optional)</small>*
 
@@ -42,8 +42,10 @@ Callback function.
 
 ### Example
 ```javascript
+// Require PlugAPI
+var PlugAPI = require('plugapi');
 // Ban user forever for spamming or trolling
 bot.moderateBanUser('xxxxxxxxxxxxxxxxxxxxxxxx');
 // Ban user for a day for negative attitude
-bot.moderateBanUser('xxxxxxxxxxxxxxxxxxxxxxxx', 4, 1440);
+bot.moderateBanUser('xxxxxxxxxxxxxxxxxxxxxxxx', 4, PlugAPI.BAN.DAY);
 ```
