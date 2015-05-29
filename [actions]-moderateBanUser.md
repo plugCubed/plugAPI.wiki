@@ -7,8 +7,7 @@ The bot needs to have bouncer permission or higher.
 
 ### Parameters
 
-##### userID
-*<small>string</small>*
+##### userID *<small>string</small>*
 
 The user's ID.
 
@@ -30,7 +29,7 @@ Duration of ban.
 
 ##### callback *<small>function (optional)</small>*
 
-Callback function.
+Callback function to be called with data from server.
 
 ***
 
