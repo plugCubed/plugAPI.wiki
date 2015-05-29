@@ -7,8 +7,7 @@ The bot needs to have bouncer permission or higher.
 
 ### Parameters
 
-##### userID
-*<small>string</small>*
+##### userID *<small>string</small>*
 
 The user's ID.
 
