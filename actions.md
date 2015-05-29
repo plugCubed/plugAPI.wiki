@@ -23,12 +23,13 @@
 
 * [meh]([actions] meh)
 * [woot]([actions] woot)
+* [grab]([actions] grab)
 
 ## Playlist actions
 * [activatePlaylist]([actions] activatePlaylist)
 * [addSongToPlaylist]([actions] addSongToPlaylist)
 * [createPlaylist]([actions] createPlaylist)
-* [getPlaylists]([actions]-getPlaylists)
+* [getPlaylists]([actions] getPlaylists)
 * playlistMoveSong
 
 ## Moderation actions
