@@ -29,8 +29,13 @@
 * [activatePlaylist]([actions] activatePlaylist)
 * [addSongToPlaylist]([actions] addSongToPlaylist)
 * [createPlaylist]([actions] createPlaylist)
+* [deletePlaylist]([actions] deletePlaylist)
+* [getActivePlaylist]([actions] getActivePlaylist)
+* [getPlaylist]([actions] getPlaylist)
 * [getPlaylists]([actions] getPlaylists)
+* [getPlaylistMedias]([actions] getPlaylistMedias)
 * [playlistMoveMedia]([actions] playlistMoveMedia)
+* [shufflePlaylist]([actions] shufflePlaylist)
 
 ## Moderation actions
 
