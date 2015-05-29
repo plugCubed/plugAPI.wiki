@@ -39,9 +39,9 @@
 
 ## Moderation actions
 
-* moderateAddDJ
+* [moderateAddDJ]([actions] moderateAddDJ)
 * [moderateBanUser]([actions] moderateBanUser)
-* moderateDeleteChat
+* [moderateDeleteChat]([actions] moderateDeleteChat)
 * [moderateForceSkip]([actions] moderateForceSkip)
 * moderateLockWaitList
 * moderateRemoveDJ
