@@ -10,7 +10,7 @@ Shuffle a playlist.
 
 ID of the playlist to shuffle.
 
-##### callback *<small>fcuntion (optional)</small>*
+##### callback *<small>function (optional)</small>*
 
 Callback function to be called with data from server.
 
