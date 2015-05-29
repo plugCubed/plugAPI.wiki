@@ -14,7 +14,7 @@ The user's ID.
 
 ##### callback *<small>function (optional)</small>*
 
-Callback function.
+Callback function to be called with data from server.
 
 ***
 
