@@ -47,5 +47,5 @@
 * [moderateMoveDJ]([actions] moderateMoveDJ)
 * [moderateMuteUser]([actions] moderateMuteUser)
 * [moderateRemoveDJ]([actions] moderateRemoveDJ)
-* moderateSetRole
+* [moderateSetRole]([actions] moderateSetRole)
 * [moderateUnbanUser]([actions] moderateUnbanUser)
