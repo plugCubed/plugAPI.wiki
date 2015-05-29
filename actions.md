@@ -28,7 +28,7 @@
 * [activatePlaylist]([actions] activatePlaylist)
 * [addSongToPlaylist]([actions] addSongToPlaylist)
 * [createPlaylist]([actions] createPlaylist)
-* getPlaylists
+* [getPlaylists]([actions]-getPlaylists)
 * playlistMoveSong
 
 ## Moderation actions
