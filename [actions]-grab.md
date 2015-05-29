@@ -16,7 +16,7 @@ Callback function to be called with data from server.
 
 ### Returns
 
-`Boolean` If the REST request got queued or not
+`true` if request queued; otherwise `false`
 
 ***
 
