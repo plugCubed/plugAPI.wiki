@@ -30,7 +30,7 @@
 * [addSongToPlaylist]([actions] addSongToPlaylist)
 * [createPlaylist]([actions] createPlaylist)
 * [getPlaylists]([actions] getPlaylists)
-* playlistMoveSong
+* [playlistMoveMedia]([actions] playlistMoveMedia)
 
 ## Moderation actions
 
