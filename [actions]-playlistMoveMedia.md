@@ -34,4 +34,8 @@ Callback function to be called with data from server.
 ```javascript
 // Move song with ID abcdef in playlist with ID 123456789 before song with ID uwvxyz
 bot.playlistMoveMedia('123456789', 'abcdef', 'uvwxyz');
+
+// Move songs with IDs abcdef, ghijkl, mnopqr in playlist with ID 123456789 before song with ID uwvxyz
+var songs = ['abcdef', 'ghijkl', 'mnopqr'];
+bot.playlistMoveMedia('123456789', songs, 'uvwxyz');
 ```
