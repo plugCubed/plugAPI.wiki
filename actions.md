@@ -43,7 +43,9 @@
 * [moderateBanUser]([actions] moderateBanUser)
 * [moderateDeleteChat]([actions] moderateDeleteChat)
 * [moderateForceSkip]([actions] moderateForceSkip)
-* moderateLockWaitList
-* moderateRemoveDJ
+* [moderateLockWaitList]([actions] moderateLockWaitList)
+* [moderateMoveDJ]([actions] moderateMoveDJ)
+* [moderateMuteUser]([actions] moderateMuteUser)
+* [moderateRemoveDJ]([actions] moderateRemoveDJ)
 * moderateSetRole
 * [moderateUnbanUser]([actions] moderateUnbanUser)
