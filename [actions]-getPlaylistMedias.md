@@ -1,4 +1,4 @@
-### getPlaylistMedias(pid)
+### getPlaylistMedias(pid[, callback])
 
 Returns all songs in a playlist.
 
@@ -9,6 +9,10 @@ Returns all songs in a playlist.
 ##### pid *<small>number</small>*
 
 ID of the playlist to retrieve the songs from.
+
+##### callback *<small>function (optional)</small>*
+
+Callback function to be called with data from server.
 
 ***
 
