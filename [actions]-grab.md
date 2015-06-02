@@ -1,6 +1,6 @@
 #### grab([callback])
 
-Grabs the actual song.
+Grabs the current song.
 
 Trying to grab the current song to the active playlist. If no playlist is currently activated the function returns false.
 
