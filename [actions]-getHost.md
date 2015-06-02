@@ -12,7 +12,7 @@ User object of the host or `null` if not currently in the room.
 
 ### Example
 ```javascript
-bot.getDJs();
+bot.getHost();
 /*
 {
     username: 'username',
