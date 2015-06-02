@@ -1,4 +1,4 @@
-### getPlaylist(pid)
+### getPlaylist(pid[, callback])
 
 Returns a playlist by ID.
 
@@ -9,6 +9,10 @@ Returns a playlist by ID.
 ##### pid *<small>number</small>*
 
 ID of the playlist to retrieve.
+
+##### callback *<small>function (optional)</small>*
+
+Callback function to be called with data from server.
 
 ***
 
