@@ -49,3 +49,4 @@
 * [moderateRemoveDJ]([actions] moderateRemoveDJ)
 * [moderateSetRole]([actions] moderateSetRole)
 * [moderateUnbanUser]([actions] moderateUnbanUser)
+* [moderateUnmuteUser]([actions] moderateUnmuteUser)
