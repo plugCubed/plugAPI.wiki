@@ -13,7 +13,7 @@ The user's ID.
 
 ##### reason *<small>int (optional)</small>*
 
-Reason for ban.
+Reason for muting.
 * 1: Violating community rules **(default)**
 * 2: Verbal abuse 
 * 3: Spamming or trolling
@@ -22,7 +22,7 @@ Reason for ban.
 
 ##### duration *<small>string (optional)</small>*
 
-Duration of ban.
+Duration of mute.
 * `s` *or* `PlugAPI.MUTE.SHORT`: 15 minutes 
 * `m` *or* `PlugAPI.MUTE.MEDIUM` : 30 minutes 
 * `l` *or* `PlugAPI.MUTE.LONG` : 45 minutes **(default)** 
