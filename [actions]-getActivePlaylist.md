@@ -4,6 +4,14 @@ Returns the active playlist.
 
 ***
 
+### Parameters
+
+##### callback *<small>function (optional)</small>*
+
+Callback function to be called with data from server.
+
+***
+
 ### Returns
 
 Playlist `Object` if there's an active playlist ; otherwise `null`
