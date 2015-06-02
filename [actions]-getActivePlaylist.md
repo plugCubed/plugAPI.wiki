@@ -1,4 +1,4 @@
-### getActivePlaylist()
+### getActivePlaylist([callback])
 
 Returns the active playlist.
 
