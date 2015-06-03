@@ -1,8 +1,10 @@
 | Key       | Type    | Description                      |
 | --------- | ------- | -------------------------------- |
-| moderator | String  | Username of mod                  |
-| clear     | Boolean | Booth Cleared (True or False)    |
-| locked    | Boolean | Booth Locked (True or False)     |
+| m         | String  | Username of mod                  |
+| c         | Boolean | Booth Cleared (True or False)    |
+| mi        | String  | ID of mod                        |
+| f         | Boolean | Booth Locked (True or False)     |
+
 
 
 ### Example
