@@ -7,7 +7,6 @@
 * [getHost]([actions] getHost)
 * [getMedia]([actions] getMedia)
 * [getRoomScore]([actions] getRoomScore)
-* [getRoomState]([actions] getRoomState)
 * [getSelf]([actions] getSelf)
 * [getStaff]([actions] getStaff)
 * [getTimeElapsed]([actions] getTimeElapsed)
