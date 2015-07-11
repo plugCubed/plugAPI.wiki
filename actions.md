@@ -1,4 +1,5 @@
 * [connect]([actions] connect)
+* [changeDJCycle]([actions ] changeDJCycle)
 * [getAdmins]([actions] getAdmins)
 * [getAmbassadors]([actions] getAmbassadors)
 * [getAudience]([actions] getAudience)
