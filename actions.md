@@ -17,6 +17,7 @@
 * [getWaitList]([actions] getWaitList)
 * [getWaitListPosition]([actions] getWaitListPosition)
 * [log]([actions] log)
+* [selfSkip]([actions] selfSkip)
 * [sendChat]([actions] sendChat)
 * [setLogger]([actions] setLogger)
 
