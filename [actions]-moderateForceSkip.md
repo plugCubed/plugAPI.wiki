@@ -2,6 +2,7 @@
 
 Skips the song.
 The bot needs to have bouncer permission or higher.
+If the bot is currently DJing, the selfSkip method is called.
 
 ***
 
