@@ -6,11 +6,11 @@ Add a song to a playlist.
 
 ### Parameters
 
-##### playlistID *<small>string</small>*
+##### playlistID *<small>number</small>*
 
 The ID of the playlist to add to.
 
-##### songID *<small>string</small>*
+##### songID *<small>number</small>*
 
 The ID of the song to add.
 
@@ -29,5 +29,5 @@ Callback function to be called with data from server.
 ### Example
 ```javascript
 // Add song with ID abcdef to playlist with ID 123456789
-bot.addSongToPlaylist('123456789', 'abcdef');
+bot.addSongToPlaylist(123456789, abcdef);
 ```
