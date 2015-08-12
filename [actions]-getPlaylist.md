@@ -25,7 +25,7 @@ Playlist `Object` if playlist is found ; otherwise `null`
 ### Example
 ```javascript
 // Get playlist with ID 123456
-bot.getPlaylist('123456');
+bot.getPlaylist(123456);
 
 // If playlist is found
 {
