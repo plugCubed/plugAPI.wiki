@@ -6,7 +6,7 @@ Delete a playlist by ID.
 
 ### Parameters
 
-##### pid *<small>string</small>*
+##### pid *<small>number</small>*
 
 The ID of the playlist to delete.
 
@@ -25,5 +25,5 @@ Callback function to be called with data from server.
 ### Example
 ```javascript
 // Delete a playlist with ID 123456
-bot.deletePlaylist('123456');
+bot.deletePlaylist(123456);
 ```
