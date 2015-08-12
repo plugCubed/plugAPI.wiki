@@ -25,7 +25,7 @@ Callback function to be called with data from server.
 ### Example
 ```javascript
 // Get songs from playlist with ID 123456
-bot.getPlaylistMedias('123456');
+bot.getPlaylistMedias(123456);
 /*
 // if playlist contains song(s)
 {
