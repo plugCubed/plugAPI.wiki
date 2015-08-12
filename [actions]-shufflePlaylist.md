@@ -25,5 +25,5 @@ Callback function to be called with data from server.
 ### Example
 ```javascript
 // Shuffle playlist with ID 123456
-bot.shufflePlaylist('123456');
+bot.shufflePlaylist(123456);
 ```
