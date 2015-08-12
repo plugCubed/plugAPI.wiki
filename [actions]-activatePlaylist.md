@@ -1,12 +1,12 @@
 ### activatePlaylist(playlistID[, callback])
 
-Activate a playlist.
+Activate a playlist by ID.
 
 ***
 
 ### Parameters
 
-##### playlistID *<small>string</small>*
+##### playlistID *<small>number</small>*
 
 The ID of the playlist to activate.
 
@@ -25,5 +25,5 @@ Callback function to be called with data from server.
 ### Example
 ```javascript
 // Activate playlist with ID 123456789
-bot.activatePlaylist('123456789');
+bot.activatePlaylist(123456789);
 ```
