@@ -15,12 +15,13 @@ Media object of the current song or `null` if no media is playing.
 bot.getMedia();
 /*
 {
-    title: 'Freefire - Dataloss (Darth & Vader Remix)',
-    format: 'x',
-    author: 'Mateus Rossetto',
+    author: 'Freefire',
     cid: 'xxxxxxxx',
-    duration: 332.935,
-    id: 'x:xxxxxxxx'
+    duration: 333,
+    format: 'x',
+    id: 'xxxxxxxxxx',
+    image: 'http://i.ytimg.com/vi/kT3vXUZ4TWc/default.jpg',
+    title: 'Dataloss (Darth & Vader Remix)'
 }
 */
 ```
