@@ -15,15 +15,26 @@ User object of the current DJ in the room or `null` if none is currently DJing.
 bot.getDJ();
 /*
 {
-    username: 'username',
-    status: 0,
-    fans: 3,
-    listenerPoints: 164,
-    language: 'en',
-    avatarID: 'bud03',
-    id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-    curatorPoints: 0,
-    djPoints: 76
+    avatarID: 'base10',
+    badge: 'style04',
+    blurb: undefined,
+    gRole: 0,
+    grab: false,
+    id: 14499521,
+    ignores: undefined,
+    joined: 'xxxx-xx-xx xx:xx:xx.xxxxx',
+    language: null,
+    level: 4,
+    notifications: undefined,
+    pp: undefined,
+    pw: undefined,
+    role: 3,
+    slug: 'xxxxxxxx',
+    status: 1,
+    sub: 0,
+    username: 'xxxxxxxxx',
+    vote: 0,
+    xp: undefined
 }
 */
 ```
