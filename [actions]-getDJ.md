@@ -21,20 +21,20 @@ bot.getDJ();
     gRole: 0,
     grab: false,
     id: 14499521,
-    ignores: [],
+    ignores: null,
     joined: 'xxxx-xx-xx xx:xx:xx.xxxxx',
-    language: 'en',
+    language: null,
     level: 4,
-    notifications: [],
-    pp: 4556,
-    pw: true,
+    notifications: undefined,
+    pp: undefined,
+    pw: undefined,
     role: 3,
-    slug: 'xxxxxxxx',
+    slug: null,
     status: 1,
     sub: 0,
     username: 'xxxxxxxxx',
     vote: 0,
-    xp: 4242
+    xp: undefined
 }
 */
 ```
