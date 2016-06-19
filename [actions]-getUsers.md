@@ -16,26 +16,48 @@ bot.getUsers();
 /*
 [
     {
-        username: 'username',
-        status: 0,
-        fans: 3,
-        listenerPoints: 164,
-        language: 'en',
-        avatarID: 'bud03',
-        id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-        curatorPoints: 0,
-        djPoints: 76
-    }, {
-        username: 'username',
-        status: 0,
-        fans: 2,
-        listenerPoints: 46,
-        language: 'en',
-        avatarID: 'bud01',
-        id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-        curatorPoints: 40,
-        djPoints: 1
-    }
+        avatarID: 'hiphop-s01',
+        badge: 'winter-s02',
+        blurb: undefined,
+        gRole: 0,
+        grab: false,
+        id: 5587691,
+        ignores: undefined,
+        joined: 'xxxx-xx-xx xx:xx:xx.xxxxx',
+        language: null,
+        level: 10,
+        notifications: undefined,
+        pp: undefined,
+        pw: undefined,
+        role: 0,
+        slug: null,
+        status: 1,
+        sub: 0,
+        username: 'xxxxxxxxx',
+        vote: 1,
+        xp: undefined 
+  }, {
+        avatarID: 'rave01',
+        badge: 'raveset-g',
+        blurb: undefined,
+        gRole: 0,
+        grab: false,
+        id: 3675243,
+        ignores: undefined,
+        joined: 'xxxx-xx-xx xx:xx:xx.xxxxx',
+        language: null,
+        level: 16,
+        notifications: undefined,
+        pp: undefined,
+        pw: undefined,
+        role: 1,
+        slug: null,
+        status: 1,
+        sub: 0,
+        username: 'xxxxxxxxxx',
+        vote: 1,
+        xp: undefined 
+   }
 ]
 */
 ```
