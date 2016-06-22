@@ -17,8 +17,9 @@ bot.getRoomScore();
 {
     positive: 9, // Woots
     listeners: 15, // Amount of listeners
-    curates: 1, // Curates
+    grabs: 1, // Grabs
     negative: 2 // Mehs
+    skipped: 2 // Songs skipped
 }
 */
 ```
