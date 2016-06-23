@@ -17,18 +17,25 @@
 ### Example
 ```javascript
 {
-    username: 'username',
-    sub: 0,
-    language: 'en',
-    level: 4,
     avatarID: 'base10',
-    joined: '2016-06-13 09:25:56.758020',
-    id: xxxxxxxxxx,
     badge: null,
-    role: 3,
+    blurb: undefined,
     gRole: 0,
-    slug: 'username slug',
-    silver: false,
-    guest: false
+    grab: false,
+    id: xxxxxxxx,
+    ignores: undefined,
+    joined: '2016-06-13 09:25:56.758020',
+    language: null,
+    level: 4,
+    notifications: undefined,
+    pp: undefined,
+    pw: undefined,
+    role: 3,
+    slug: null,
+    status: 1,
+    sub: 0,
+    username: 'username',
+    vote: 0,
+    xp: undefined
 }
 ```
