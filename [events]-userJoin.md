@@ -1,26 +1,34 @@
 | Key               | Type   | Description                                                   |
 | ----------------- | ------ | ------------------------------------------------------------- |
 | username          | String | Username of user                                              |
-| status            | Int    | User status (0 - Available, 1 - AFK, 2 - Working, 3 - Gaming) |
-| fans              | Int    | Number of fans                                                |
-| listenerPoints    | Int    | Number of points earned by wooting                            |
-| language          | String | language of user                                              |
+| sub               | Int    | (0 - no subscriber, 1 - subscriber)                           |
+| language          | String | Language of user                                              |
+| level             | Int    | User level                                                    |
 | avatarID          | String | Avatar of user                                                |
+| joined            | Time   | Time when user joined plug.dj                                 |
 | id                | String | User ID of user                                               |
-| curatorPoints     | Int    | Number of points earned by grabbing                           |
-| djPoints          | Int    | number of points earned by djing                              |
+| badge             | String | Badge of user                                                 |
+| role              | Int    | User role in the room                                         |
+| grole             | Int    | User global role (BA, Admin)                                  |
+| slug              | String | Users slug                                                    |
+| silver            | Bool   | User is silver subscriber                                     |
+| guest             | Bool   | User is guest                                                 |
 
 ### Example
 ```javascript
 {
     username: 'username',
-    status: 0,
-    fans: 3,
-    listenerPoints: 164,
+    sub: 0,
     language: 'en',
-    avatarID: 'bud03',
-    id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-    curatorPoints: 0,
-    djPoints: 76
+    level: 4,
+    avatarID: 'base10',
+    joined: '2016-06-13 09:25:56.758020',
+    id: xxxxxxxxxx,
+    badge: null,
+    role: 3,
+    gRole: 0,
+    slug: 'username slug',
+    silver: false,
+    guest: false
 }
 ```
