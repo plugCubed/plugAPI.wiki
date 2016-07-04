@@ -7,7 +7,7 @@ Read about some of the different events here.
 * [chatDelete]([events] chatDelete)
 * [curateUpdate]([events] curateUpdate)
 * [advance]([events] advance)
-* [djUpdate]([events] djUpdate)
+* [djListUpdate]([events] djListUpdate)
 * [emote]([events] emote)
 * [followJoin]([events] followJoin)
 * [modAddDj]([events] modAddDJ)
