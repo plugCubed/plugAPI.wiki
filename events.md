@@ -5,7 +5,7 @@ Read about some of the different events here.
 * [boothLocked]([events] boothLocked)
 * [chat]([events] chat)
 * [chatDelete]([events] chatDelete)
-* [curateUpdate]([events] curateUpdate)
+* [grab]([events] grab)
 * [advance]([events] advance)
 * [djListUpdate]([events] djListUpdate)
 * [emote]([events] emote)
