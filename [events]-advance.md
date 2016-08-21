@@ -1,16 +1,15 @@
 | Key            | Type             | Description                                         |
 | -------------- | ---------------- | --------------------------------------------------- |
-| dj             | user object      | Current DJ                                          |
-| lastPlay       | object           | Informations about last play                        |
-| media          | object           | Media informations                                  |
+| currentDJ      | user object      | Current DJ                                          |
+| lastPlay       | object           | Information about last play                         |
+| media          | object           | Media information                                   |
 | mediaStartTime | string           | Server timestamp for when the media started playing |
-| earn           | boolean          | If the previous DJ earned points from his play       |
+| earn           | boolean          | If the previous DJ earned points from his play      |
 
 ### Example
 ```javascript
 {
-    currentDJ: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-    dj: {
+    currentDJ: {
         user: {
             id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
             username: 'plug.dj',
