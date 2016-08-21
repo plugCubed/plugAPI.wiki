@@ -19,6 +19,7 @@
 * [getWaitList]([actions] getWaitList)
 * [getWaitListPosition]([actions] getWaitListPosition)
 * [joinBooth]([actions] joinBooth)
+* [leaveBooth]([actions] leaveBooth)
 * [log]([actions] log)
 * [selfSkip]([actions] selfSkip)
 * [sendChat]([actions] sendChat)
