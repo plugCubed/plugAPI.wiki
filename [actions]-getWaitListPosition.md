@@ -6,7 +6,7 @@ Get where in the waitlist a user is.
 
 ### Parameters
 
-##### userID *<small>string</small>*
+##### userID *<small>number</small>*
 
 ID of the user.
 

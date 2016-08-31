@@ -6,7 +6,7 @@ Get a user.
 
 ### Parameters
 
-##### userID *<small>string</small>*
+##### userID *<small>number</small>*
 
 ID of the user.
 
