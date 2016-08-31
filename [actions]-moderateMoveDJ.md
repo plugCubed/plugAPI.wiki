@@ -7,7 +7,7 @@ The bot needs to have manager permission or higher.
 
 ### Parameters
 
-##### userID *<small>string</small>*
+##### userID *<small>number</small>*
 
 ID of user to move.
 
