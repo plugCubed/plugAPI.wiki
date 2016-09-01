@@ -21,4 +21,5 @@ Read about some of the different events here.
 * [userLeave]([events] userLeave)
 * [userUpdate]([events] userUpdate)
 * [vote]([events] vote)
+* [command]([events] command)
 
