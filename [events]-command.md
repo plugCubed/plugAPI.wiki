@@ -1,18 +1,18 @@
-| Key            | Type       | Description                                      |
-| -------------- | ---------- | ------------------------------------------------ |
-| raw            | Object     | Raw message object                               |
-| id             | Int        | Message ID                                       |
-| from           | Object     | User object                                      |
-| message        | String     | Raw message                                      |
-| mentions       | Array      | String array of people metioned                  |
-| muted          | Bool       | Mute status of user                              |
-| message        | String     | Message type                                     |
-| command        | String     | Message w/o command indicator                    |
-| args           | Array      | String array of cmd arguments                    |
-| respond        | Function   | Sends a message w/ mentioning the sender         |
-| respondTimeout | Function   | Sends a message, deletes it after specified time |
-| havePermission | Function   | Returns if user has perm or not (Bool)           |
-| isFrom         | Function   | Returns user                                     |
+| Key            | Type       | Description                                             |
+| -------------- | ---------- | ------------------------------------------------------- |
+| raw            | Object     | Raw message object                                      |
+| id             | Int        | Message ID                                              |
+| from           | Object     | User object                                             |
+| message        | String     | Raw message                                             |
+| mentions       | Array      | String array of people metioned                         |
+| muted          | Bool       | Mute status of user                                     |
+| message        | String     | Message type                                            |
+| command        | String     | Message w/o command indicator                           |
+| args           | Array      | String array of cmd arguments                           |
+| respond        | Function   | Sends a message w/ mentioning the sender                |
+| respondTimeout | Function   | Sends a message, deletes it after specified time        |
+| havePermission | Function   | Returns if user has perm or not (Bool)                  |
+| isFrom         | Function   | Returns true if userid (from arg) is valid for the user |
 
 ### Example
 ```
