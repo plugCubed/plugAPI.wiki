@@ -9,7 +9,7 @@
 | message        | String     | Message type                                            |
 | command        | String     | Message w/o command indicator                           |
 | args           | Array      | String array of cmd arguments                           |
-| respond        | Function   | Sends a message w/ mentioning the sender                |
+| respond        | Function   | Sends a message with mentioning the command's sender    |
 | respondTimeout | Function   | Sends a message, deletes it after specified time        |
 | havePermission | Function   | Returns if user has perm or not (Bool)                  |
 | isFrom         | Function   | Returns true if userid (from arg) is valid for the user |
