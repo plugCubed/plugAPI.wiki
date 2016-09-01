@@ -17,11 +17,13 @@
 ### Example
 ```
 { raw: 
-   { cid: '3832143-1472747916733',
+   {
+     cid: '3832143-1472747916733',
      message: '!command',
      sub: 1,
      uid: 111111,
-     un: 'username' },
+     un: 'username'
+   },
   id: '3832143-1472747916733',
   from: 
    User {
