@@ -8,14 +8,14 @@
 | muted          | Bool       | Mute status of user                                     |
 | message        | String     | Message type                                            |
 | command        | String     | Message w/o command indicator                           |
-| args           | Array      | String array of cmd arguments                           |
-| respond        | Function   | Sends a message with mentioning the command's sender    |
+| args           | Array      | String array of command arguments                           |
+| respond        | Function   | Sends a message that mentions the command's sender    |
 | respondTimeout | Function   | Sends a message, deletes it after specified time        |
 | havePermission | Function   | Returns if user has perm or not (Bool)                  |
 | isFrom         | Function   | Returns true if userid (from arg) is valid for the user |
 
 ### Example
-```
+```javascript
 { raw: 
    {
      cid: '3832143-1472747916733',
@@ -60,3 +60,25 @@
   isFrom: [Function]
 }
 ```
+
+### Code Example:
+
+```javascript
+
+bot.on('command:ping', function(data) {
+   return data.respond('Pong!')
+});
+
+bot.on('command:skip', function(data) {
+    if (data.havePermission(PlugAPI.ROOM_ROLE.BOUNCER)) {
+        bot.moderateForceSkip(function() {
+           data.respond('Skipped the song');
+        });
+    }
+     // OR
+     data.havePermission(PlugAPI.ROOM_ROLE.BOUNCER, function() { 
+        bot.moderateForceSkip(function() {
+           data.respond('Skipped the song');
+        });
+     });
+})
