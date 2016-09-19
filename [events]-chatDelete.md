@@ -1,12 +1,12 @@
 | Key       | Type   | Description           |
 | --------- | ------ | --------------------- |
-| moderator | String | Username of mod       |
-| chatID    | String | Unique ID of chat msg |
+| mi        | integer| id of mod             |
+| c         | String | Unique ID of chat msg |
 
 ### Example
 ```javascript
 {
-    moderator: 'username',
-    chatID: 'xxxxxxxxxxxxxx'
+    mi: 1234567,
+    chatID: '1234567-12345678901234'
 }
 ```
