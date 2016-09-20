@@ -6,6 +6,10 @@ Check if a user's permission matches the permission
 
 ### Parameters
 
+##### userID *<small>number</small>*
+
+ID of the user.
+
 ##### permission *<small>number</small>*
 
 The permission to check (one of the following):
