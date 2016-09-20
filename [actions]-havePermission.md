@@ -16,6 +16,7 @@ The permission to check (one of the following):
 
 ```javascript
 PlugAPI.ROOM_ROLE.NONE
+PlugAPI.ROOM_ROLE.RESIDENTDJ
 PlugAPI.ROOM_ROLE.BOUNCER
 PlugAPI.ROOM_ROLE.MANAGER
 PlugAPI.ROOM_ROLE.COHOST
