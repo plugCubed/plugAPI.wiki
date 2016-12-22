@@ -12,13 +12,13 @@ ID of the playlist to retrieve the songs from.
 
 ##### callback *<small>function (optional)</small>*
 
-Callback function to be called with data from server.
+Callback function to be called with data (`Array` of songs) from server.
 
 ***
 
 ### Returns
 
-`Array` containing songs from the playlist.
+`null`
 
 ***
 
