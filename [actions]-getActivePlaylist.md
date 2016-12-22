@@ -8,13 +8,13 @@ Returns the active playlist.
 
 ##### callback *<small>function (optional)</small>*
 
-Callback function to be called with data from server.
+Callback function to be called with data (Playlist `Object` if there's an active playlist; otherwise `null`) from server.
 
 ***
 
 ### Returns
 
-Playlist `Object` if there's an active playlist ; otherwise `null`
+`null`
 
 ***
 
