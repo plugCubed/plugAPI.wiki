@@ -8,12 +8,12 @@ Retrieve all playlists.
 
 ##### callback *<small>function (optional)</small>*
 
-Callback function to be called with data from server.
+Callback function to be called with data (`Array`) from server.
 
 ***
 
 ### Returns
-`Array` containing all playlists
+`true` if request queued; otherwise `false`
 
 ***
 
