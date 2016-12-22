@@ -12,13 +12,13 @@ ID of the playlist to retrieve.
 
 ##### callback *<small>function (optional)</small>*
 
-Callback function to be called with data from server.
+Callback function to be called with data (Playlist `Object` if playlist is found; otherwise `null`) from server.
 
 ***
 
 ### Returns
 
-Playlist `Object` if playlist is found ; otherwise `null`
+Playlist `null`
 
 ***
 
