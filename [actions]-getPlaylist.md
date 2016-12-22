@@ -18,7 +18,7 @@ Callback function to be called with data (Playlist `Object` if playlist is found
 
 ### Returns
 
-Playlist `null`
+`null`
 
 ***
 
