@@ -10,15 +10,15 @@
 ```javascript
 {
     currentDJ: {
-            id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-            username: 'plug.dj',
-            ...
+        id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
+        username: 'plug.dj',
+        ...
     },
     lastPlay: {
         dj: {
-                id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-                username: 'plug.dj',
-                ...
+            id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
+            username: 'plug.dj',
+            ...
         },
         media: {
             title: 'Freefire - Dataloss (Darth & Vader Remix)',
