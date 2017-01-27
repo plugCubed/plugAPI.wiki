@@ -17,6 +17,7 @@ Read about some of the different events here.
 * [modMoveDJ]([events] modMoveDJ)
 * [modRemoveDJ]([events] modRemoveDJ)
 * [modSkip]([events] modSkip)
+* [roomDescriptionUpdate]([events] roomDescriptionUpdate)
 * [roomJoin]([events] roomJoin)
 * [roomMinChatLevelUpdate]([events] roomMinChatLevelUpdate)
 * [userJoin]([events] userJoin)
