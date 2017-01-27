@@ -8,12 +8,14 @@
 ### Output
 ```javascript
 {
-    u: xxxxxxx,
-    n: 'xxxxxxxxx',
+    raw: {
+        u: xxxxxxx,
+        n: 'xxxxxxxxx',
+    },
     user: {
-      id: xxxxxx,
-      username: 'plug.dj',
-      ...
+        id: xxxxxx,
+        username: 'plug.dj',
+        ...
     },
     name: 'xxxxxxxxx'
 }
