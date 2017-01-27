@@ -10,7 +10,7 @@
 {
     raw: {
         u: xxxxxxx,
-        d: 'xxxxxxxxx'
+        w: 'xxxxxxxxx'
     },
     user: 
       User {
