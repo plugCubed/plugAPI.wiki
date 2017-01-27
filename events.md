@@ -21,6 +21,7 @@ Read about some of the different events here.
 * [roomJoin]([events] roomJoin)
 * [roomMinChatLevelUpdate]([events] roomMinChatLevelUpdate)
 * [roomNameUpdate]([events] roomNameUpdate)
+* [roomWelcomeUpdate]([events] roomWelcomeUpdate)
 * [userJoin]([events] userJoin)
 * [userLeave]([events] userLeave)
 * [userUpdate]([events] userUpdate)
