@@ -10,9 +10,10 @@
 {
     raw: {
         u: xxxxxxx,
-        n: 'xxxxxxxxx',
+        n: 'xxxxxxxxx'
     },
-    user: {
+    user: 
+      User {
         id: xxxxxx,
         username: 'plug.dj',
         ...
