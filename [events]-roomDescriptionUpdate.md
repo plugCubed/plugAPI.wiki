@@ -5,11 +5,13 @@
 | user        | Object  | User object      |
 | description | String  | Room description |
 
-### Output
+### Example
 ```javascript
 {
-    u: xxxxxxx,
-    d: 'xxxxxxxxx',
+    raw: {
+        u: xxxxxxx,
+        d: 'xxxxxxxxx'
+    },
     user: {
       id: xxxxxx,
       username: 'plug.dj',
