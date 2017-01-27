@@ -1,9 +1,9 @@
-| Key         | Type    | Description      |
-| ----------- | ------- | ---------------- |
-| u           | Integer | Userid of user   |
-| w           | String  | Room welcome     |
-| user        | Object  | User object      |
-| description | String  | Room welcome     |
+| Key     | Type    | Description    |
+| ------- | ------- | -------------- |
+| u       | Integer | Userid of user |
+| w       | String  | Room welcome   |
+| user    | Object  | User object    |
+| welcome | String  | Room welcome   |
 
 ### Example
 ```javascript
