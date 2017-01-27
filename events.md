@@ -10,6 +10,7 @@ Read about some of the different events here.
 * [djListUpdate]([events] djListUpdate)
 * [emote]([events] emote)
 * [followJoin]([events] followJoin)
+* [gifted]([events] gifted)
 * [modAddDj]([events] modAddDJ)
 * [modBan]([events] modBan)
 * [modMoveDJ]([events] modMoveDJ)
