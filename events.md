@@ -1,12 +1,13 @@
 Read about some of the different events here.
 
 **Note:** Not all of these are up-to-date.
+* [advance]([events] advance)
 * [boothCycle]([events] boothCycle)
 * [boothLocked]([events] boothLocked)
 * [chat]([events] chat)
 * [chatDelete]([events] chatDelete)
+* [command]([events] command)
 * [grab]([events] grab)
-* [advance]([events] advance)
 * [djListUpdate]([events] djListUpdate)
 * [emote]([events] emote)
 * [followJoin]([events] followJoin)
@@ -16,11 +17,9 @@ Read about some of the different events here.
 * [modMoveDJ]([events] modMoveDJ)
 * [modRemoveDJ]([events] modRemoveDJ)
 * [modSkip]([events] modSkip)
-* [roomMinChatLevelUpdate]([events] roomMinChatLevelUpdate)
 * [roomJoin]([events] roomJoin)
+* [roomMinChatLevelUpdate]([events] roomMinChatLevelUpdate)
 * [userJoin]([events] userJoin)
 * [userLeave]([events] userLeave)
 * [userUpdate]([events] userUpdate)
 * [vote]([events] vote)
-* [command]([events] command)
-
