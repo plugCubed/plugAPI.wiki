@@ -12,10 +12,11 @@
         u: xxxxxxx,
         d: 'xxxxxxxxx'
     },
-    user: {
-      id: xxxxxx,
-      username: 'plug.dj',
-      ...
+    user: 
+      User {
+        id: xxxxxx,
+        username: 'plug.dj',
+        ...
     },
     welcome: 'xxxxxxxxx'
 }
