@@ -1,0 +1,20 @@
+| Key         | Type    | Description       |
+| ----------- | ------- | ----------------- |
+| u           | Integer | Userid of user    |
+| n           | String  | Updated room name |
+| user        | Object  | User object       |
+| name        | String  | Updated room name |
+
+### Output
+```javascript
+{
+    u: xxxxxxx,
+    n: 'xxxxxxxxx',
+    user: {
+      id: xxxxxx,
+      username: 'plug.dj',
+      ...
+    },
+    name: 'xxxxxxxxx'
+}
+```
