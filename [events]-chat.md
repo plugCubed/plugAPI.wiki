@@ -6,7 +6,7 @@
 | uid | Integer | Sender's id  |
 | un | String | Sender's username |
 | from | Object | User object |
-| mentions | Array | Array of users mentioned |
+| mentions | Array | Array of mentioned users' objects |
 | type | String | Message type (message/mention/emote) |
 
 #### Example
@@ -40,20 +40,43 @@ bot.on('chat', function(data) {
         ignores: undefined,
         joined: 'xxxx-xx-xx xx:xx:xx.xxxxxx',
         language: null,
-        level: xx,
+        level: 3,
         notifications: undefined,
         pp: undefined,
         pw: undefined,
         role: 0,
         slug: null,
-        status: x,
-        sub: x,
+        status: 1,
+        sub: 1,
         username: 'username',
-        vote: x,
+        vote: 0,
         xp: undefined
     },
     message: 'hello world',
-    mentions: [],
+    mentions: [ 
+      User {
+        avatarID: 'base06',
+        badge: null,
+        blurb: undefined,
+        gRole: 0,
+        grab: false,
+        id: xxxxxxx,
+        ignores: undefined,
+        joined: '2012-02-27 12:54:49.051668',
+        language: 'en',
+        level: 17,
+        notifications: undefined,
+        pp: undefined,
+        pw: undefined,
+        role: 5,
+        slug: 'xxxxxxxxx',
+        status: 1,
+        sub: 0,
+        username: 'xxxxxxxxx',
+        vote: 0,
+        xp: undefined
+      }
+    ],
     muted: false,
     type: 'message'
 }
