@@ -16,69 +16,67 @@
 
 ### Example
 ```javascript
-{ raw: 
-   {
-     cid: '3832143-1472747916733',
-     message: '!command',
-     sub: 1,
-     uid: 111111,
-     un: 'username'
-   },
-  id: '3832143-1472747916733',
-  from: 
-   User {
-     avatarID: 'zoo-s03',
-     badge: null,
-     blurb: undefined,
-     gRole: 0,
-     grab: false,
-     id: 111111,
-     ignores: undefined,
-     joined: '2016-09-01 18:43:00.359000',
-     language: null,
-     level: 17,
-     notifications: undefined,
-     pp: undefined,
-     pw: undefined,
-     role: 2,
-     slug: null,
-     status: 1,
-     sub: 1,
-     username: 'username',
-     vote: 0,
-     xp: undefined 
-  },
-  message: '!command',
-  mentions: [],
-  muted: false,
-  type: 'message',
-  command: 'command',
-  args: [ '' ],
-  respond: [Function],
-  respondTimeout: [Function],
-  havePermission: [Function],
-  isFrom: [Function]
+{
+    raw: {
+        cid: '1234567-1472747916733',
+        message: '!command',
+        sub: 1,
+        uid: 1234567,
+        un: 'username'
+    },
+    id: '1234567-1472747916733',
+    from: 
+      User {
+        avatarID: 'zoo-s03',
+        badge: null,
+        blurb: undefined,
+        gRole: 0,
+        grab: false,
+        id: 1234567,
+        ignores: undefined,
+        joined: '2016-09-01 18:43:00.359000',
+        language: null,
+        level: 17,
+        notifications: undefined,
+        pp: undefined,
+        pw: undefined,
+        role: 2,
+        slug: null,
+        status: 1,
+        sub: 1,
+        username: 'username',
+        vote: 0,
+        xp: undefined 
+    },
+    message: '!command',
+    mentions: [],
+    muted: false,
+    type: 'message',
+    command: 'command',
+    args: [ '' ],
+    respond: [Function],
+    respondTimeout: [Function],
+    havePermission: [Function],
+    isFrom: [Function]
 }
 ```
 
 ### Code Example:
-
 ```javascript
-
 bot.on('command:ping', function(data) {
-   return data.respond('Pong!')
+    return data.respond('Pong!');
 });
 
 bot.on('command:skip', function(data) {
     if (data.havePermission(PlugAPI.ROOM_ROLE.BOUNCER)) {
         bot.moderateForceSkip(function() {
-           data.respond('Skipped the song');
+            data.respond('Skipped the song');
         });
     }
-     // OR
-     data.havePermission(PlugAPI.ROOM_ROLE.BOUNCER, function() { 
+    // OR
+    data.havePermission(PlugAPI.ROOM_ROLE.BOUNCER, function() { 
         bot.moderateForceSkip(function() {
-           data.respond('Skipped the song');
+            data.respond('Skipped the song');
         });
-     });
+    });
 })
