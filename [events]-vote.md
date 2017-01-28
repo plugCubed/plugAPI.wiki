@@ -3,7 +3,7 @@
 | v       | Int    | User vote (1 for Woot, -1 for Meh) |
 | i       | String | User ID of user                    |
 
-### 
+### Data Returned
 ```javascript
 {
     data: {
