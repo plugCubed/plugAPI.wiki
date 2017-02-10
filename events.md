@@ -14,6 +14,7 @@ Read about some of the different events here.
 * [grab]([events] grab)
 * [modAddDj]([events] modAddDJ)
 * [modBan]([events] modBan)
+* [modMute]([events] modMute)
 * [modMoveDJ]([events] modMoveDJ)
 * [modRemoveDJ]([events] modRemoveDJ)
 * [modSkip]([events] modSkip)
