@@ -1,16 +1,17 @@
 | Key       | Type   | Description              |
 | --------- | ------ | ------------------------ |
-| moderator | string | Username of moderator    |
-| index     | int    | New position             |
-| old       | int    | Old position             |
-| userID    | string | UserID of the moved user |
-
+| m | string | Username of moderator    |
+| mi     | int    | User ID of moderator             |
+| u       | string    | Username of the moved user              |
+| o    | int | Old position |
+| n    | int | New position |
 ### Example
 ```javascript
 {
-    moderator: 'xxxxxxxxx',
-    index: 3,
-    old: 5,
-    userID: 'xxxxxxxxxxxxxxxxxxxxxxxx'
+    m: 'xxxxxxxxx',
+    mi: xxxxxxxxx,
+    u: 'xxxxxxxxx',
+    o: 1,
+    n: 0
 }
 ```

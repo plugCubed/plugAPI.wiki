@@ -1,28 +1,32 @@
 | Key               | Type   | Description                                                   |
 | ----------------- | ------ | ------------------------------------------------------------- |
-| username          | String | Username of user                                              |
-| status            | Int    | User status (0 - Available, 1 - AFK, 2 - Working, 3 - Gaming) |
-| fans              | Int    | Number of fans                                                |
-| listenerPoints    | Int    | Number of points earned by wooting                            |
-| dateJoined        | String | Date user joined                                              |
-| language          | String | language of user                                              |
-| avatarID          | String | Avatar of user                                                |
-| id                | String | User ID of user                                               |
-| curatorPoints     | Int    | Number of points earned by grabbing                           |
-| djPoints          | Int    | number of points earned by djing                              |
+| User          | Object | User object                                             |
 
-### Example
+### Example data returned
 ```javascript
 {
-    username: 'xxxxxxxxxxxxxx',
-    status: 0,
-    fans: 0,
-    listenerPoints: 0,
-    dateJoined: 'xxxx-xx-xxxxx:xx:xx:xxxxxx',
-    language: 'xx',
-    avatarID: 'xxxxxx',
-    id: 'xxxxxxxxxxxxxxxxxxxxxxxx',
-    curatorPoints: 0,
-    djPoints: 0
+User {
+avatarID: 'xxxxxxxx',
+badge: 'xxxxxx',
+blurb: undefined,
+gRole: 0,
+grab: false,
+id: xxxxxx,
+ignores: undefined,
+joined: 'xxxx-xx-xxxxx:xx:xx:xxxxxx',
+language: null,
+level: 3,
+notifications: undefined,
+pp: undefined,
+pw: undefined,
+rawun: 'xxxxxxxxxxxxxx',
+role: 0,
+silver: false,
+slug: null,
+status: 1,
+sub: 0,
+username: 'xxxxxxxxxxxxxx',
+vote: 0,
+xp: undefined }
 }
 ```

@@ -1,14 +1,17 @@
 | Key       | Type   | Description      |
 | --------- | ------ | ---------------- |
-| moderator | String | Username of mod  |
-| username  | String | Username of user |
-| userID    | String | UserID of user   |
+| m | String | Username of mod  |
+| mi | int | UserID of mod |
+| t | String | Username of user   |
+| d | Bool |   |
 
 ### Example
 ```javascript
 {
-    moderator: 'xxxxxxxxxxx',
-    username: 'xxxxxxxxxxx',
-    userID: 'xxxxxxxxxxxxxxxxxxxxxxxx'
+  m: 'xxxxxxxxxxx',
+  mi: xxxxxxxxx,
+  t: 'xxxxxxxxxxx',
+  d: false
+
 }
 ```
