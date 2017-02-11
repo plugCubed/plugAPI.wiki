@@ -1,4 +1,5 @@
 #### getBaseURL()
+*(5.0.0)*
 
 Gets the currently set baseUrl that https requests are being sent to.
 

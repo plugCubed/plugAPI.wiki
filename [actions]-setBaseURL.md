@@ -1,4 +1,5 @@
 #### setBaseURL(url)
+*(5.0.0)*
 
 Sets the baseUrl to the url that API requests will be sent to
 

@@ -1,4 +1,5 @@
 #### setJar(jar)
+*(5.0.0)*
 
 Sets the [tough-cookie](https://www.npmjs.com/package/tough-cookie) jar to a custom instance that user specifies
 

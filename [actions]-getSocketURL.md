@@ -1,4 +1,5 @@
 #### getSocketURL()
+*(5.0.0)*
 
 Gets the currently set socketUrl that WebSocket requests are being sent to.
 
