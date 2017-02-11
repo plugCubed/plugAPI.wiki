@@ -2,6 +2,9 @@
 
 Gets the room's history of songs played (50 in total)
 
+**NOTE: in PlugAPI versions greater than 5 callback is optional, previous versions require it**
+
+
 ***
 
 ### Parameters
@@ -20,7 +23,7 @@ An array of objects that represents the previous 50 songs that have been played.
 
 ### Example
 ```javascript
-//without callback
+//without callback (only works in PlugAPI versions greater than 5)
 const history = bot.getHistory();
 console.log(history);
 
