@@ -5,12 +5,16 @@
 * [getAdmins]([actions] getAdmins)
 * [getAmbassadors]([actions] getAmbassadors)
 * [getAudience]([actions] getAudience)
+* [getBaseUrl]([actions] getBaseURL)
 * [getDJ]([actions] getDJ)
 * [getDJs]([actions] getDJs)
+* [getJar]([actions] getJar)
+* [getHistory]([actions] getHistory)
 * [getHost]([actions] getHost)
 * [getMedia]([actions] getMedia)
 * [getRoomScore]([actions] getRoomScore)
 * [getSelf]([actions] getSelf)
+* [getSocketUrl]([actions] getSocketURL)
 * [getStaff]([actions] getStaff)
 * [getTimeElapsed]([actions] getTimeElapsed)
 * [getTimeRemaining]([actions] getTimeRemaining)
@@ -23,7 +27,10 @@
 * [leaveBooth]([actions] leaveBooth)
 * [selfSkip]([actions] selfSkip)
 * [sendChat]([actions] sendChat)
+* [setBaseUrl]([actions] setBaseURL)
+* [setJar]([actions] setJar)
 * [setLogger]([actions] setLogger)
+* [setSocketUrl]([actions] setSocketURL)
 
 ## Vote
 
