@@ -1,7 +1,7 @@
 Read about some of the different events here.
 
 **Note:** Not all of these are up-to-date.
-* [advance]([events] advance)
+* [advance](https://github.com/plugCubed/plugAPI/wiki/[events]-advance)
 * [chat]([events] chat)
 * [chatDelete]([events] chatDelete)
 * [command]([events] command)
