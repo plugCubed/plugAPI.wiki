@@ -1,5 +1,7 @@
 Welcome to the plugAPI wiki!
 
-[Events](https://github.com/TATDK/plugapi/wiki/events) - Read about some of the events.
+**NOTE: These docs are for PlugAPI < 5. For the latest docs go [here](https://plugcubed.github.io/plugAPI)** 
 
-[Actions](https://github.com/TATDK/plugapi/wiki/actions) - Read about the actions.
+[Events](https://github.com/plugCubed/plugAPI/wiki/events) - Read about some of the events.
+
+[Actions](https://github.com/plugCubed/plugAPI/wiki/actions) - Read about the actions.
